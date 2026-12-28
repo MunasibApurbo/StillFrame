@@ -5,18 +5,20 @@
 
 This build hasn’t been notarized by Apple. [macOS may block it from opening.](https://support.apple.com/en-us/102445)
 
-A Mac app for screenshots and screen recordings. That’s my other app, [Desktudio](https://github.com/MunasibApurbo/Desktudio), in the pictures below.
+Capture a window or record your screen, then edit it right on your Mac.
 
 ### Screenshots
 
 Press <kbd>⇧ ⌘ 9</kbd> and pick a window or drag to select an area. Add an arrow, highlight a detail or blur something private.
 
-![Still Frame’s markup tools around a selected area, with a red arrow pointing to the rightmost knob](assets/markup.png)
+![Still Frame’s markup tools with an arrow pointing to a monitor in the video](assets/markup.png)
 
 ### Screen recording
 
 Press <kbd>⌃ ⇧ R</kbd> to start and again to stop. In the editor, trim the clip, zoom in on a detail or change the frame before exporting.
 
-![Still Frame’s video editor with two zooms on the timeline and frame controls on the right](assets/recording.png)
+![Still Frame’s recording editor showing the frame at 2:23 and an example zoom timeline](assets/recording.png)
+
+Both examples use a still from [*Can You Trust MKBHD?* by Marques Brownlee at 2:23](https://www.youtube.com/watch?v=KTDJiVpSDTI&t=143s).
 
 [Setup, privacy and uninstall](HELP.md) · [Releases](https://github.com/MunasibApurbo/StillFrame/releases) · [Report a bug](https://github.com/MunasibApurbo/StillFrame/issues/new/choose)
