@@ -1,0 +1,17 @@
+.build/
+.swiftpm/
+build/
+dist/
+DerivedData/
+xcuserdata/
+*.xcuserstate
+*.app/
+*.dmg
+*.p12
+*.p8
+*.key
+*.mobileprovision
+.env*
+.DS_Store
+Backups/
+*.sfrec/

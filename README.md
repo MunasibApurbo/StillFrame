@@ -22,3 +22,17 @@ Press <kbd>⌃ ⇧ R</kbd> to start and again to stop. In the editor, trim the c
 Both examples use a still from [*Can You Trust MKBHD?* by Marques Brownlee at 2:23](https://www.youtube.com/watch?v=KTDJiVpSDTI&t=143s).
 
 [Setup, privacy and uninstall](HELP.md) · [Releases](https://github.com/MunasibApurbo/StillFrame/releases) · [Report a bug](https://github.com/MunasibApurbo/StillFrame/issues/new/choose)
+
+### Build from source
+
+On an Apple silicon Mac with macOS 26 or later and Xcode 26 or later, run these commands in the repo.
+
+```sh
+swift test
+bash Scripts/build.sh
+open "build/Still Frame.app"
+```
+
+The shared interface package lives in `Packages/MunasibSuiteUI`. To test it separately, run `swift test --package-path Packages/MunasibSuiteUI`.
+
+The [shared UI package](Packages/MunasibSuiteUI/LICENSE) uses MIT. The Still Frame app license is pending. The video frame in the screenshots belongs to its original creator.
