@@ -1,0 +1,8 @@
+*
+!/.gitignore
+!/README.md
+!/app-icon.png
+!/RELEASE-NOTES.md
+!/.github/
+!/.github/ISSUE_TEMPLATE/
+!/.github/ISSUE_TEMPLATE/problem.md
