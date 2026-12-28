@@ -1,5 +1,7 @@
 ## Still Frame 2.1
 
-Choose Screenshot or Screen Record in the main window. Use the editor to annotate a capture, blur details or highlight an area.
+Press **⇧⌘9** for a screenshot or **⌃⇧R** to start and stop recording. In the editor, add a note, blur a detail or zoom in on a click.
 
-Requires Apple silicon and macOS 26 or later. Download the DMG, open it and drag Still Frame to Applications. Allow screen recording when prompted.
+Requires an Apple silicon Mac running macOS 26 or later. Open the DMG, drag Still Frame to Applications and launch it from there.
+
+[First capture, privacy and recovery](https://github.com/MunasibApurbo/StillFrame/blob/main/HELP.md)
