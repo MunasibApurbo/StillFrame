@@ -1,43 +1,29 @@
-<div align="center">
-<img src="app-icon.png" width="80" alt="">
-<h1>Still Frame</h1>
-<p>For the two things I keep saying on my Mac.</p>
-</div>
+<p align="center"><img src="assets/icon.png" width="72" alt=""></p>
+<h1 align="center">Still Frame</h1>
 
-| “Here, let me show you.” | “Wait, it only happens when I click.” |
-| :---: | :---: |
-| [![Screenshot mode with an area selected](screenshots/capture.png)](screenshots/capture.png) | [![Screen Record mode with microphone and camera controls](screenshots/record.png)](screenshots/record.png) |
-| <kbd>⇧ ⌘ 9</kbd> Screenshot | <kbd>⌃ ⇧ R</kbd> Screen recording |
+Take screenshots and record your screen on Mac. I used my other app, [Desktudio](https://github.com/MunasibApurbo/Desktudio), for these examples.
 
-Hover over a window and click, or drag around just the bit you need. Changed your mind? Hit <kbd>Esc</kbd>. To stop a recording, press <kbd>⌃ ⇧ R</kbd> again.
+### Screenshots
 
-## A few little things I like
+Press <kbd>⇧ ⌘ 9</kbd> and pick a window or drag to select an area. Add an arrow, highlight a detail or blur something private.
 
-- **Scroll** captures a long page in one image. Goodbye, part 1 of 7.
-- **OCR** copies text from places that won't let you select it.
-- **Spotlight** dims everything around the bit you're pointing at.
-- **History** can stitch several screenshots together. Sometimes there really are seven.
+![Still Frame’s markup tools around a selected area, with a red arrow pointing to the rightmost knob](assets/markup.png)
 
-## Can I try it?
+### Screen recording
 
-I'm getting the first [GitHub download](https://github.com/MunasibApurbo/Still-Frame/releases) ready for Apple silicon Macs running macOS 26 or later.
+Press <kbd>⌃ ⇧ R</kbd> to start and again to stop. In the editor, trim the clip, zoom in on a detail or change the frame before exporting.
+
+![Still Frame’s video editor with two zooms on the timeline and frame controls on the right](assets/recording.png)
 
 <details>
-<summary>Where do my screenshots go?</summary>
+<summary>Where do my captures go?</summary>
 
-Quick Save puts them in `~/Pictures/Stillframe` by default. Change that in **Settings → Export**. Removing a History entry leaves the file on disk.
+Quick Save puts screenshots in `~/Pictures/Stillframe` by default. Change the folder in **Settings → Export**. Removing a History entry leaves the file on disk.
 
-Captures stay local by default. Making a temporary link uploads a copy to Litterbox or your configured service. Visual search uses Litterbox and Google Lens. Opening an image in Photopea shares it with an external editor. Skip these options for private captures.
+Captures stay local by default. Temporary links upload a copy to Litterbox or your configured service. Visual search uses Litterbox and Google Lens. Opening an image in Photopea shares it with that editor.
 
 </details>
 
-<details>
-<summary>First launch and permissions</summary>
+Apple silicon · macOS 26 or later · [Releases](https://github.com/MunasibApurbo/Still-Frame/releases) · [Report a bug](https://github.com/MunasibApurbo/Still-Frame/issues/new/choose)
 
-Open the DMG, drag Still Frame to Applications and launch it from there. Allow screen recording in **System Settings → Privacy & Security**. Reopen the app if macOS asks. Camera and microphone access are optional.
-
-To uninstall, quit Still Frame and move it to the Trash. Your saved captures stay put.
-
-</details>
-
-[Found a bug?](https://github.com/MunasibApurbo/Still-Frame/issues/new/choose) Tell me what you clicked and what happened. Issues are public, so please leave out private screenshots.
+I'm still getting the first download ready.
