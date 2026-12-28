@@ -1,7 +1,7 @@
 import ImageIO
 import AVFoundation
 import XCTest
-@testable import Stillframe
+@testable import StillFrame
 
 @MainActor final class WriterTests: XCTestCase {
     func testEmptyRecordingDoesNotSucceed() async throws {

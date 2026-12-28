@@ -1,6 +1,6 @@
 import AppKit
 import XCTest
-@testable import Stillframe
+@testable import StillFrame
 
 func fixture(_ width: Int = 80, _ height: Int = 60) -> CGImage {
     var bytes = [UInt8]()
@@ -23,7 +23,7 @@ func pixel(_ image: CGImage, x: Int, y: Int) -> [UInt8] {
 
 extension XCTestCase {
     func makeIsolatedDefaults() -> UserDefaults {
-        let suite = "StillframeTests." + UUID().uuidString
+        let suite = "StillFrameTests." + UUID().uuidString
         let defaults = UserDefaults(suiteName: suite)!
         addTeardownBlock {
             UserDefaults(suiteName: suite)?.removePersistentDomain(forName: suite)

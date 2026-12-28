@@ -1,6 +1,6 @@
 import CoreGraphics
 import XCTest
-@testable import Stillframe
+@testable import StillFrame
 
 final class ScrollPerformanceTests: XCTestCase {
     func testSmallScrollSteps() throws {

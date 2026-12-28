@@ -1,7 +1,7 @@
 import AppKit
 import Carbon.HIToolbox
 import XCTest
-@testable import Stillframe
+@testable import StillFrame
 
 final class ModelAndCaptureTests: XCTestCase {
     func testRetinaCropAndAnnotationsUseTopLeftSourcePixels() throws {
@@ -86,7 +86,7 @@ final class ModelAndCaptureTests: XCTestCase {
         XCTAssertEqual(try FileManager.default.contentsOfDirectory(atPath: root.path).sorted(),
                        [first, second, jpg, heic].map(\.lastPathComponent).sorted())
         XCTAssertEqual(pixel(try XCTUnwrap(ImageFile.load(first)), x: 0, y: 0), pixel(image, x: 0, y: 0))
-        let domain = "StillframeTests." + UUID().uuidString
+        let domain = "StillFrameTests." + UUID().uuidString
         let prefs = UserDefaults(suiteName: domain)!
         defer { prefs.removePersistentDomain(forName: domain) }
         let state = StudioState(defaults: prefs)
@@ -206,7 +206,7 @@ final class ModelAndCaptureTests: XCTestCase {
     }
 
     @MainActor func testScopedAndFullResetsAndPrimaryActionVisibility() throws {
-        let suite = "StillframeTests." + UUID().uuidString
+        let suite = "StillFrameTests." + UUID().uuidString
         let defaults = UserDefaults(suiteName: suite)!
         defer { defaults.removePersistentDomain(forName: suite) }
 
@@ -302,7 +302,7 @@ final class ModelAndCaptureTests: XCTestCase {
         defer { try? FileManager.default.removeItem(at: root) }
 
         let fileURL = try ImageFile.save(fixture(), to: root, format: .png)
-        let domain = "StillframeTests." + UUID().uuidString
+        let domain = "StillFrameTests." + UUID().uuidString
         let prefs = UserDefaults(suiteName: domain)!
         defer { prefs.removePersistentDomain(forName: domain) }
 

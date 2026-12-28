@@ -1,11 +1,11 @@
 import AppKit
 import XCTest
-@testable import Stillframe
+@testable import StillFrame
 
 final class StudioNavigationTests: XCTestCase {
     @MainActor func testStudioHitTargets() async throws {
         _ = NSApplication.shared
-        let suite = "StillframeTests." + UUID().uuidString
+        let suite = "StillFrameTests." + UUID().uuidString
         let defaults = try XCTUnwrap(UserDefaults(suiteName: suite))
         defer { defaults.removePersistentDomain(forName: suite) }
         let state = StudioState(defaults: defaults)

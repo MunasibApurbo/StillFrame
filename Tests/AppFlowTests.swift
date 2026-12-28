@@ -3,7 +3,7 @@ import Carbon.HIToolbox
 import ScreenCaptureKit
 import SwiftUI
 import XCTest
-@testable import Stillframe
+@testable import StillFrame
 
 final class AppFlowTests: XCTestCase {
     @MainActor private func pointer(_ type: NSEvent.EventType, _ point: CGPoint, in canvas: EditorCanvas) throws -> NSEvent {
@@ -14,7 +14,7 @@ final class AppFlowTests: XCTestCase {
 
     @MainActor func testRegionDragMarkupResizeAndCustomizableKeyboardExport() throws {
         _ = NSApplication.shared
-        let suite = "StillframeTests." + UUID().uuidString
+        let suite = "StillFrameTests." + UUID().uuidString
         let defaults = UserDefaults(suiteName: suite)!
         defer { defaults.removePersistentDomain(forName: suite) }
 
@@ -54,7 +54,7 @@ final class AppFlowTests: XCTestCase {
 
     @MainActor func testStudioEditorCleanupAndScreenCaptureKitOnOwnWindow() async throws {
         _ = NSApplication.shared
-        let suite = "StillframeTests." + UUID().uuidString
+        let suite = "StillFrameTests." + UUID().uuidString
         let defaults = UserDefaults(suiteName: suite)!
         defer { defaults.removePersistentDomain(forName: suite) }
         let state = StudioState(defaults: defaults)
@@ -300,7 +300,7 @@ final class AppFlowTests: XCTestCase {
 
     @MainActor func testSettingsWindowIsNotHiddenOrExcludedDuringCapture() async throws {
         _ = NSApplication.shared
-        let suite = "StillframeTests." + UUID().uuidString
+        let suite = "StillFrameTests." + UUID().uuidString
         let defaults = UserDefaults(suiteName: suite)!
         defer { defaults.removePersistentDomain(forName: suite) }
 
@@ -417,7 +417,7 @@ final class AppFlowTests: XCTestCase {
     @MainActor func testSettingsWindowRemainsVisibleAndCapturableDuringLiveDisplayCapture() async throws {
         try XCTSkipUnless(CGPreflightScreenCaptureAccess(), "Screen Recording access is required for DesktopCapture.frames")
         _ = NSApplication.shared
-        let suite = "StillframeTests." + UUID().uuidString
+        let suite = "StillFrameTests." + UUID().uuidString
         let defaults = UserDefaults(suiteName: suite)!
         defer { defaults.removePersistentDomain(forName: suite) }
 
@@ -658,7 +658,7 @@ final class AppFlowTests: XCTestCase {
 
     @MainActor func testToolIconRightClickSizeMenuAndCommandScrollSizing() throws {
         _ = NSApplication.shared
-        let suite = "StillframeTests." + UUID().uuidString
+        let suite = "StillFrameTests." + UUID().uuidString
         let defaults = UserDefaults(suiteName: suite)!
         defer { defaults.removePersistentDomain(forName: suite) }
 
@@ -762,7 +762,7 @@ final class AppFlowTests: XCTestCase {
 
     @MainActor func testLatestCaptureCardContextMenuHostsCleanly() async throws {
         _ = NSApplication.shared
-        let suite = "StillframeTests." + UUID().uuidString
+        let suite = "StillFrameTests." + UUID().uuidString
         let defaults = UserDefaults(suiteName: suite)!
         defer { defaults.removePersistentDomain(forName: suite) }
         let root = FileManager.default.temporaryDirectory.appendingPathComponent(UUID().uuidString)
@@ -819,7 +819,7 @@ final class AppFlowTests: XCTestCase {
 
     @MainActor func testContextMenuOnlyMenuBarReflectsEnabledItems() throws {
         _ = NSApplication.shared
-        let suite = "StillframeTests." + UUID().uuidString
+        let suite = "StillFrameTests." + UUID().uuidString
         let defaults = UserDefaults(suiteName: suite)!
         defer { defaults.removePersistentDomain(forName: suite) }
 
@@ -853,7 +853,7 @@ final class AppFlowTests: XCTestCase {
 
     @MainActor func testQuickAccessOverlayPinnedEditAndURLSchemeRouting() async throws {
         _ = NSApplication.shared
-        let suite = "StillframeTests." + UUID().uuidString
+        let suite = "StillFrameTests." + UUID().uuidString
         let defaults = UserDefaults(suiteName: suite)!
         defer { defaults.removePersistentDomain(forName: suite) }
 
@@ -922,7 +922,7 @@ final class AppFlowTests: XCTestCase {
 
     @MainActor func testHandleReopenRaisesLastActiveWindowAndFallsBackToStudio() throws {
         _ = NSApplication.shared
-        let suite = "StillframeTests.reopen.\(UUID().uuidString)"
+        let suite = "StillFrameTests.reopen.\(UUID().uuidString)"
         let defaults = UserDefaults(suiteName: suite)!
         defer { defaults.removePersistentDomain(forName: suite) }
 

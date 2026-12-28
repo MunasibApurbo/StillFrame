@@ -2,7 +2,7 @@ import AppKit
 import Carbon.HIToolbox
 import SwiftUI
 import XCTest
-@testable import Stillframe
+@testable import StillFrame
 
 final class EditorCanvasTests: XCTestCase {
     @MainActor func testDocumentRevisionAndOverlayMarksCache() throws {
@@ -128,7 +128,7 @@ final class EditorCanvasTests: XCTestCase {
         XCTAssertEqual(horizontal.width, 188)
         XCTAssertEqual(horizontal.height, 60)
 
-        let suite = "StillframeTests." + UUID().uuidString
+        let suite = "StillFrameTests." + UUID().uuidString
         let defaults = UserDefaults(suiteName: suite)!
         defer { defaults.removePersistentDomain(forName: suite) }
 
@@ -277,7 +277,7 @@ final class EditorCanvasTests: XCTestCase {
         XCTAssertGreaterThan(tailTipPixel[2], tailTipPixel[0])
 
         // Undo coalescing keeps slider / scroll drags to one clean undo step
-        let suite = "StillframeTests." + UUID().uuidString
+        let suite = "StillFrameTests." + UUID().uuidString
         let defaults = UserDefaults(suiteName: suite)!
         defer { defaults.removePersistentDomain(forName: suite) }
 
@@ -359,7 +359,7 @@ final class EditorCanvasTests: XCTestCase {
         XCTAssertGreaterThan(span, 24, "Wrapped callout text must span multiple lines vertically, not clip to 1 line")
 
         // 2. Inline editing with distant top tail stays anchored to bubble (not tail) and grows bubble for long text
-        let suite = "StillframeTests." + UUID().uuidString
+        let suite = "StillFrameTests." + UUID().uuidString
         let defaults = UserDefaults(suiteName: suite)!
         defer { defaults.removePersistentDomain(forName: suite) }
 
@@ -491,7 +491,7 @@ final class EditorCanvasTests: XCTestCase {
 
     @MainActor func testSpotlightAndBlurSettingsPersistApplyToCanvasAndReset() throws {
         _ = NSApplication.shared
-        let suite = "StillframeTests." + UUID().uuidString
+        let suite = "StillFrameTests." + UUID().uuidString
         let defaults = UserDefaults(suiteName: suite)!
         defer { defaults.removePersistentDomain(forName: suite) }
 
@@ -742,7 +742,7 @@ final class EditorCanvasTests: XCTestCase {
         XCTAssertEqual(SettingsPane.allCases, [.general, .permissions, .appearance, .capture, .recording, .editor, .export, .shortcuts])
         XCTAssertEqual(EditorSettingsGroup.allCases, [.actionStrip, .markupTools, .toolEffects])
 
-        let suite = "StillframeTests." + UUID().uuidString
+        let suite = "StillFrameTests." + UUID().uuidString
         let defaults = UserDefaults(suiteName: suite)!
         defer { defaults.removePersistentDomain(forName: suite) }
         let state = StudioState(defaults: defaults)
@@ -789,7 +789,7 @@ final class EditorCanvasTests: XCTestCase {
     @MainActor func testCanvasDragSnapGuidesAndScreenCapturePermissionState() throws {
         _ = NSApplication.shared
         // 1. Access check mirrors CGPreflightScreenCaptureAccess cleanly without custom modal prompts
-        let suite = "StillframeTests." + UUID().uuidString
+        let suite = "StillFrameTests." + UUID().uuidString
         let defaults = UserDefaults(suiteName: suite)!
         defer { defaults.removePersistentDomain(forName: suite) }
         let state = StudioState(defaults: defaults)

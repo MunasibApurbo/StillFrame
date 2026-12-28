@@ -1,5 +1,5 @@
 import AppKit
-@_exported import MunasibSuiteUI
+@_exported import SuiteColors
 import SwiftUI
 
 // MARK: - Glass Environment & Nesting Guard

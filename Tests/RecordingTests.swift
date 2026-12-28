@@ -2,7 +2,7 @@ import AppKit
 import CoreGraphics
 import Foundation
 import XCTest
-@testable import Stillframe
+@testable import StillFrame
 
 final class RecordingTests: XCTestCase {
     func testAutoZoomClusteringAndMerging() {
@@ -156,7 +156,7 @@ final class RecordingTests: XCTestCase {
     }
 
     @MainActor func testRecordingSettingsPersistenceAndReset() {
-        let suite = "StillframeTests.recording.\(UUID().uuidString)"
+        let suite = "StillFrameTests.recording.\(UUID().uuidString)"
         let defaults = UserDefaults(suiteName: suite)!
         defer { defaults.removePersistentDomain(forName: suite) }
 
@@ -189,7 +189,7 @@ final class RecordingTests: XCTestCase {
 
     @MainActor func testRecordAreaHidesAndExcludesOwnAppWindowsAndRestoresOnCancel() {
         _ = NSApplication.shared
-        let suite = "StillframeTests.recordhide.\(UUID().uuidString)"
+        let suite = "StillFrameTests.recordhide.\(UUID().uuidString)"
         let defaults = UserDefaults(suiteName: suite)!
         defer { defaults.removePersistentDomain(forName: suite) }
 
@@ -459,7 +459,7 @@ final class RecordingTests: XCTestCase {
         ]
         XCTAssertFalse(RecordingCompositor.isCursorIdle(in: clickSamples, at: 2.5, threshold: 2.0))
 
-        let suite = "StillframeTests.editor.\(UUID().uuidString)"
+        let suite = "StillFrameTests.editor.\(UUID().uuidString)"
         let defaults = UserDefaults(suiteName: suite)!
         defer { defaults.removePersistentDomain(forName: suite) }
         let app = AppController(state: StudioState(defaults: defaults))

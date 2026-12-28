@@ -33,6 +33,6 @@ bash Scripts/build.sh
 open "build/Still Frame.app"
 ```
 
-The shared interface package lives in `Packages/MunasibSuiteUI`. To test it separately, run `swift test --package-path Packages/MunasibSuiteUI`.
+The shared interface package lives in `SuiteColors`. To test it separately, run `swift test --package-path SuiteColors`.
 
-The [shared UI package](Packages/MunasibSuiteUI/LICENSE) uses MIT. The Still Frame app license is pending. The video frame in the screenshots belongs to its original creator.
+The [shared UI package](SuiteColors/LICENSE) uses MIT. The Still Frame app license is pending. The video frame in the screenshots belongs to its original creator.

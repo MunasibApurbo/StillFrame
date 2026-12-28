@@ -2,18 +2,12 @@
 import PackageDescription
 
 let package = Package(
-    name: "Stillframe",
+    name: "StillFrame",
     platforms: [.macOS(.v26)],
-    products: [.executable(name: "Stillframe", targets: ["Stillframe"])],
-    dependencies: [
-        .package(path: "Packages/MunasibSuiteUI")
-    ],
+    products: [.executable(name: "StillFrame", targets: ["StillFrame"])],
+    dependencies: [.package(path: "SuiteColors")],
     targets: [
-        .executableTarget(
-            name: "Stillframe",
-            dependencies: ["MunasibSuiteUI"],
-            resources: [.process("Assets")]
-        ),
-        .testTarget(name: "StillframeTests", dependencies: ["Stillframe"])
+        .executableTarget(name: "StillFrame", dependencies: ["SuiteColors"], path: "Sources", resources: [.process("Assets")]),
+        .testTarget(name: "StillFrameTests", dependencies: ["StillFrame"], path: "Tests")
     ]
 )
